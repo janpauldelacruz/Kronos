@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+pandas
+torch
+transformers
+huggingface_hub
